@@ -9,6 +9,9 @@
 
   ⌗  ࿐  I always use my Yatta or Dessa skin!! The colors are always vibrant!
 
+♡ I am an artist and animator!! 
+
+
   🩷 MY FAVORITE SHIPS:
 
   ⚊ Dyle x Dessa ( MY OTP )
