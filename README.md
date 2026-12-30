@@ -1,16 +1,43 @@
-## Hi there 👋
+💉🕰
 
-<!--
-**syringetime/syringetime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✧ ABOUT TRIXIE/YATTA/DYLESSA/SYRINGE
 
-Here are some ideas to get you started:
+🍬  ,  ☆ Yatta fictionkin! 
+* Pronouns: She / They!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ୨୧ Has 48 Yatta skins on Pony Town!
+
+  ⌗  ࿐  I always use my Yatta or Dessa skin!! The colors are always vibrant!
+
+  🩷 MY FAVORITE SHIPS:
+
+  ⚊ Dyle x Dessa ( MY OTP )
+
+  ⚊ Scraps x Brightney
+
+  ⚊ Yatta x Tisha
+
+  ⚊ Poppy x Connie
+
+  ⚊ Cocoa x Ginger
+
+  ⚊ Bassie x Soulvester
+
+  🎀 HEADCANONS!!
+
+  ➤ Bassie and Poppy are Dyle and Dessa's older daughters.
+
+  ➤ Scraps and Goob are Dandy's children.
+
+  ➤ Yatta and Dyle are siblings.
+
+  💮 FANCHILDREN SKINS
+
+  ➡︎ Daisy : Dyle x Dessa
+
+  ➡︎ Crafty : Scraps x Brightney
+
+  ➡︎ Nova : Bassie x Soulvester
+
+  ➡︎ Bubbles : Poppy x Connie
+  
