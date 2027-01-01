@@ -44,7 +44,7 @@
 
   ➡︎ Bubbles : Poppy x Connie
 
-  💮 NOTES
+  🪽 NOTES
 
   ➥ You can c+h with me freely on PT! Just whisper me first! ^^
 
