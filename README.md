@@ -43,4 +43,10 @@
   ➡︎ Nova : Bassie x Soulvester
 
   ➡︎ Bubbles : Poppy x Connie
+
+  💮 NOTES
+
+  ➥ You can c+h with me freely on PT! Just whisper me first! ^^
+
+  ➥ I am currently in a party, so please dont invite me to any parties! 
   
