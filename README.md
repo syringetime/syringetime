@@ -43,10 +43,4 @@
   ➡︎ Nova : Bassie x Soulvester
 
   ➡︎ Bubbles : Poppy x Connie
-
-  🪽 NOTES
-
-  ➥ c+h is only allowed if you're a friend of mine, or if you're in my party, or if you ship any of my ships! 
-
-  ➥ I am currently in a party, so please dont invite me to any parties! 
   
